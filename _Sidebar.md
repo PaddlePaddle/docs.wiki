@@ -1,1 +1,2 @@
 - [Operator's Parameter Name Conventions](https://github.com/PaddlePaddle/FluidDoc/wiki/Operator's-Parameter-Name-Convention)
+- [Developer's Guide to Fluid(Chinese Version)](https://github.com/PaddlePaddle/FluidDoc/wiki/Paddle-Fluid-%E5%BC%80%E5%8F%91%E8%80%85%E6%8C%87%E5%8D%97)
