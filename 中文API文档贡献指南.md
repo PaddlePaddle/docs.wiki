@@ -3,9 +3,6 @@
 
 PaddlePaddle 的中文API文档以 rst 文件的格式，存储于 [PaddlePaddle/FluidDoc](https://github.com/PaddlePaddle/FluidDoc) 中，通过技术手段，将rst文件转为 HTML文件后呈现至[官网API文档](https://www.paddlepaddle.org.cn/documentation/docs/zh/api/index_cn.html) 。如果想要修改中文API文档，需要按以下流程完成修改。
 
-修改流程如下：
-![图片](https://agroup-bos-bj.cdn.bcebos.com/bj-5a2bc84b1c588217dc9fb968adbd6f94b6198bd1)
-
 ## 一、修改前的准备工作
 
 ### 1.1 Fork
