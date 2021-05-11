@@ -7,7 +7,7 @@ PaddlePaddle 的中文API文档以 rst 文件的格式，存储于 [PaddlePaddle
 
 ### 1.1 Fork
 先跳转到  [PaddlePaddle/FluidDoc](https://github.com/PaddlePaddle/FluidDoc) GitHub 首页，然后单击 Fork 按钮，生成自己仓库下的目录，比如你的 GitHub 用户名为 USERNAME，则生成： https://github.com/USERNAME/FluidDoc。
-![图片](https://agroup-bos-bj.cdn.bcebos.com/bj-bd60b7bae36d9017e51d98ec97361baece4fb1d4)
+
 
 ### 1.2 Clone
 将你目录下的远程仓库clone到本地。
