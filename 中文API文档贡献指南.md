@@ -208,14 +208,12 @@ upstream
 
 在你push后在对应仓库会提醒你进行PR操作：
 
-![图片](https://agroup-bos-bj.cdn.bcebos.com/bj-26dbe0d53e357ea3d19bfc315d92d453e2f56d58)
 
 点击后，按格式填写PR内容，即可。
 
 ## 五、review&merge
 
 提交PR后，可以点击右侧的Reviewers，指定 Paddle 的同学进行 Review。
-![图片](https://agroup-bos-bj.cdn.bcebos.com/bj-d45a49b006a49828331d548b4143f0aee536524f)
 
 目前，Paddle 负责API文档的同学是 @TCChenLong，可以直接指定他进行文档Review；此外，你也可以指定 @jzhang533、@saxon-zh、@Heeenrrry、@swtkiwi、@dingjiaweiww等同学review 。
 
