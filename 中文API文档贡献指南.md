@@ -49,7 +49,7 @@ Paddle 使用 clang-format 来调整 C/C++ 源代码格式，请确保 clang-for
 目前，[docs](https://github.com/PaddlePaddle/docs) 的 `docs/api/` 下存放了与 Paddle 中文API文档所有相关的文件。说明如下：
 ```
 docs/api
-|--paddle                      # 存放中文API文档，文件名为api_name_cn.rst,路径为真实实现的路径
+|--paddle                      # 存放中文API文档，文件名为api_name_cn.rst,路径为暴露的路径
 |    |--amp
 |    |--compat
 |    |--device
@@ -91,7 +91,7 @@ On branch my-cool-stuff
 Changes not staged for commit:
 (use "git add <file>..." to update what will be committed)
 (use "git restore <file>..." to discard changes in working directory)
-modified:   paddle/tensor/math/all_cn.rst
+modified:   paddle/all_cn.rst
 
 no changes added to commit (use "git add" and/or "git commit -a")
 
@@ -199,7 +199,7 @@ upstream
 
 ## CI
 
-Paddle 中与文档相关的CI 流水线是 `FluidDoc1`等，主要对以下几个方面进行检查:
+Paddle 中与文档相关的CI 流水线是 `Docs-NEW`等，主要对以下几个方面进行检查:
 
 - 检查PR CLA
 - 检查增量修改的API是否需要相关人员审核
