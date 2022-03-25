@@ -26,7 +26,7 @@ Note：如果构建失败，可以点击日志页面右上角的 **重新构建*
 
 ### 三、通过 Docs ，一起构建 Paddle 的预览
 
-你可以在 Docs PR 的描述区，通过关键词 `PADDLEPADDLE_PR=xxx` xxx 为 Paddle 的PR号，如 `PADDLEPADDLE_PR=40926` 那么就会一起构建 Docs 与 Paddle 这两个PR的预览。
+你可以在 Docs PR 的描述区，通过关键词 `PADDLEPADDLE_PR=xxx` 同时构建Docs 与 Paddle 两个PR的预览，即中英文文档预览（xxx 为 Paddle 的PR号，如 `PADDLEPADDLE_PR=40926`）。
 
 ![image](https://user-images.githubusercontent.com/11935832/160040388-30c7bf53-cd80-4101-94b7-6cd57bc1709d.png)
 
