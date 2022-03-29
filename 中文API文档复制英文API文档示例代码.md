@@ -4,7 +4,7 @@
 
 在英文文档的示例代码的code block中添加 `:name: code_id` 标识符，在中文文档的对应位置，添加 `COPY-FROM: <api_name>:<code_id>` 即可.
 
-> api_name 为该API的公开路径。如 `paddle.add` 、 `paddle.any` 、`paddle.nn.Conv2D`、 `paddle.optimizer.Adadelta.`
+> api_name 为该API的公开路径。如 `paddle.add` 、 `paddle.any` 、`paddle.nn.Conv2D`.
 
 
 ## 示例
