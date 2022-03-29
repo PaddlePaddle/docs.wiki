@@ -1,5 +1,3 @@
-# 中文API文档复制英文API文档示例代码
-
 为了保证中英文API文档示例代码的一致性，飞桨提供了中文API文档复制英文API文档示例代码的方式。通过在英文文档的示例代码处添加placeholder 标识符，同时，在对应中文文档的示例代码处按照规则放置对应的placeholder即可，具体如下：
 
 在英文文档的示例代码的code block中添加 `:name: code_id` 标识符，在中文文档的对应位置，添加 `COPY-FROM: <api_name>:<code_id>` 即可.
