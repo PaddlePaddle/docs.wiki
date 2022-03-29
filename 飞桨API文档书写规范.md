@@ -3,7 +3,7 @@
 2. **API文档的字段:** API名称、API功能描述、API参数、API返回、API代码示例、API属性(class)、API方法(methods)等。是否写API抛出异常的情况，不做强制要求。
 3. **alias和update_api标签:** 无需在docstring和中文文档中编写，文档自动生成工具会进行处理。对于计划废弃的fluid下的API，请添加`@deprecated` 装饰器。（[PR25912](https://github.com/PaddlePaddle/Paddle/pull/25912)）
 4. **API功能描述:** 请注意，看文档的用户没有和开发同学一样的知识背景。因此，请提示用户在什么场景下使用该API。请使用深度学习领域通用的词汇和说法。([深度学习常用术语表](https://github.com/PaddlePaddle/FluidDoc/wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%B8%B8%E7%94%A8%E6%9C%AF%E8%AF%AD%E8%A1%A8))。
-5. **API参数:** 写清楚对输入参数的要求，写清楚在不同情况下的行为区别（例默认值时的行为）。同类性质的参数（如：输入tensor `x`，每个API中的`name` 参数），可以直接从这里copy内容：**[常用文档写法](https://github.com/PaddlePaddle/FluidDoc/blob/develop/doc/templates/common_docs.py)**。
+5. **API参数:** 写清楚对输入参数的要求，写清楚在不同情况下的行为区别（例默认值时的行为）。同类性质的参数（如：输入tensor `x`，每个API中的`name` 参数），可以直接从这里copy内容：**[常用文档写法](https://github.com/PaddlePaddle/docs/blob/develop/docs/templates/common_docs.py)**。
 6. **API代码示例:** 中英文文档当中的代码示例完全一致(means identical, comments可不用翻译)。代码示例使用2.0版本中的API，可运行。尽量不用random输入，注释形式给出输出值。
 7. **其他:** 2.0 中的API，对于``Variable、LodTensor、Tensor``，统一使用``Tensor``。`to_variable`也统一改为`to_tensor`。
 8. 构造输入数据时，尽量使用paddle提供的API，如:`paddle.zeros, paddle.ones, paddle.full, paddle.arange, paddle.rand, paddle.randn, paddle.randint, paddle.normal, paddle.uniform`。
