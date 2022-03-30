@@ -180,7 +180,7 @@ upstream
 ## 五、review&merge
 
 提交PR后，可以指定 Paddle 的同学进行 Review。
-目前，Paddle 负责API文档的同学是 @TCChenLong、@jzhang533、@saxon-zh、@Heeenrrry、@dingjiaweiww等 。
+目前，Paddle 负责API文档的同学是 @TCChenLong、@jzhang533、@Ligoml、@dingjiaweiww等 。
 
 ## CI
 
