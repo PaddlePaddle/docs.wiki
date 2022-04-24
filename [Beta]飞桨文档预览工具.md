@@ -7,22 +7,11 @@
 
 ## 二、Docs 的预览
 
-### 1、点击 Docs-NEW 的 Details 进入日志页面。
-当你提交PR后，Docs-NEW 流水线一方面会进行文档的格式检查以及示例代码检查，另一方面会构建预览，在该流水线运行完成后（无论状态是成功✅ 或是失败❌），都可以点击 Details，
-进入日志详情。
+当你提交PR后，bot会自动发送该PR的预览链接，如下：
 
-![image](https://user-images.githubusercontent.com/11935832/160039052-4ce7404c-dbc6-430b-a68d-21c8d49b73b0.png)
+![image](https://user-images.githubusercontent.com/11935832/164955484-9b1d0b5e-50ef-4e3a-a8ea-86bcfeee6d24.png)
 
-### 2、找到预览链接并打开
-
-通过关键词 `ipipe_log_param_preview_url` 找到预览链接，并打开，会进入你的PR构建的官网预览，然后进入你修改的文档，即可查看预览效果。
-
-![image](https://user-images.githubusercontent.com/11935832/160039724-bd3ea2fc-10bb-4d7e-8d1f-54193eaae3a3.png)
-
-Note：如果构建失败，可以点击日志页面右上角的 **重新构建** 构建预览。
-
-![image](https://user-images.githubusercontent.com/11935832/160040464-1a0fa38a-bac2-4701-863f-921d2be53aaf.png)
-
+只需要等 Docs-New 的CI运行完成后（注意，目前要能运行至只差 `approve` 的状态，才能正常预览，否则可能会 Oops），就可以正常预览了。
 
 ### 三、通过 Docs ，一起构建 Paddle 的预览
 
