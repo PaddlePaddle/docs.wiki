@@ -52,8 +52,8 @@
 	    .. math::
 	        out = x + y
 	
-	    **Note**:
-	    ``paddle.add`` supports broadcasting. If you want know more about broadcasting, please refer to :ref:`user_guide_broadcasting` .
+	    Note:
+	        ``paddle.add`` supports broadcasting. If you want know more about broadcasting, please refer to :ref:`user_guide_broadcasting` .
 	
 	    Args:
 		    x (Tensor): the input tensor, it's data type should be float32, float64, int32, int64.
@@ -197,7 +197,7 @@ API功能描述部分只需要尽可能简单的描述出API的功能作用即�
 		``paddle.add`` 遵守broadcasting,如您想了解更多, 请参见 :ref:`cn_user_guide_broadcasting` .
 英文：
 
-    **Note**:
+    Note:
         ``paddle.add`` supports broadcasting. If you want know more about broadcasting, please refer to :ref:`user_guide_broadcasting` .
 
 
@@ -448,8 +448,8 @@ API的方法用来描述API所包含的方法，一些类的API会有这个内�
 
 英文：
 	
-	**Note**:
-	input value must be greater than or equal to zero.
+	Note:
+	    input value must be greater than or equal to zero.
 	
 ### 警告
 警告部分需要慎重使用，一般是不推荐用户使用的API方法（例1），或者是已经有计划要废弃的API（例2），需要用警告来说明。
