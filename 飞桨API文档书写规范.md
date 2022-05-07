@@ -12,8 +12,8 @@
 中文时：
 
     形状:
-          - input: 形状为（批大小, 通道数，高度，宽度），即，HCHW格式的4-D Tensor。
-          - output: 形状为（批大小, 卷积核个数，输出图像的高度，输出图像的高度）的4-D Tensor。
+          - input: 形状为（批大小，通道数，高度，宽度），即，HCHW格式的4-D Tensor。
+          - output: 形状为（批大小，卷积核个数，输出图像的高度，输出图像的高度）的4-D Tensor。
 
 英文时：
 
@@ -107,7 +107,7 @@
 	    
             - x (Tensor) - 输入的Tensor，数据类型为：float32、float64、int32、int64。
 	    - y (Tensor) - 输入的Tensor，数据类型为：float32、float64、int32、int64。
-	    - name (str, 可选) - 操作的名称(可选，默认值为None）。更多信息请参见 :ref:`api_guide_Name`。
+	    - name (str，可选) - 操作的名称(可选，默认值为None）。更多信息请参见 :ref:`api_guide_Name`。
 	..
 	  说明：API参数可优先copy常用文档写法中的参数，参数的描述要准确，还要重点描述参数的功能作用及使用场景。
 	
