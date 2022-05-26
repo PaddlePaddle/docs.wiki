@@ -148,7 +148,7 @@
 ### API 名称
 API名称直接写API的名字即可，不需要将全路径写全；
  
-**如 paddle.add **
+**如 paddle.add**
 
     add
     ---------
