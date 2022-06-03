@@ -98,18 +98,18 @@
 	    out = x + y
 	    
 	.. note::
-       ``paddle.add`` 遵守broadcasting，如您想了解更多，请参见 :ref:`cn_user_guide_broadcasting` 。
+       ``paddle.add`` 遵守 broadcasting，如您想了解更多，请参见 :ref:`cn_user_guide_broadcasting` 。
 	..
-	  说明：以上为API描述部分，只需要尽可能简单的描述出API的功能作用即可，要让用户能快速看懂。这个case可以拆解为3个部分，功能作用 + 计算公式 + 注解部分；
+	  说明：以上为 API 描述部分，只需要尽可能简单的描述出 API 的功能作用即可，要让用户能快速看懂。这个 case 可以拆解为3个部分，功能作用 + 计算公式 + 注解部分；
 	
 	参数
 	:::::::::
 	    
-	    - **x** (Tensor) - 输入的Tensor，数据类型为：float32、float64、int32、int64。
-	    - **y** (Tensor) - 输入的Tensor，数据类型为：float32、float64、int32、int64。
+	    - **x** (Tensor) - 输入的 Tensor，数据类型为：float32、float64、int32、int64。
+	    - **y** (Tensor) - 输入的 Tensor，数据类型为：float32、float64、int32、int64。
 	    - **name** (str，可选) - 具体用法请参见  :ref:`api_guide_Name` ，一般无需设置，默认值为 None。
 	..
-	  说明：API参数可优先copy常用文档写法中的参数，参数的描述要准确，还要重点描述参数的功能作用及使用场景。
+	  说明：API 参数可优先 copy 常用文档写法中的参数，参数的描述要准确，还要重点描述参数的功能作用及使用场景。
 	
 	返回
 	:::::::::
