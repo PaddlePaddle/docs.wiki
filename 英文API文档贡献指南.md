@@ -135,7 +135,7 @@ copyright_checker........................................................Passed
 
 ### 3.2 确保本地仓库是最新的
 
-在准备发起 Pull Request 之前，需要同步原仓库（https://github.com/PaddlePaddle/Paddle）最新的代码。
+在准备发起 Pull Request 之前，需要同步原仓库（https://github.com/PaddlePaddle/Paddle ）最新的代码。
 
 首先通过 ``git remote`` 查看当前远程仓库的名字。
 
