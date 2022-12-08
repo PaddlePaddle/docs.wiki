@@ -30,4 +30,5 @@ Note：使用此方法，需要等 Paddle PR 的 `PR-CI-Build` 流水线通过�
 Note：使用此方法，需要等 Paddle PR 的 `PR-CI-Build` 流水线通过后，才会正确的构建 Paddle 的预览。
 并由paddle-bot触发回复：
 
-![image](https://user-images.githubusercontent.com/79295425/206376276-4653823f-d476-4ef8-b1b1-75129bff94f6.png)
+![image](https://user-images.githubusercontent.com/79295425/206376779-478b7e56-0871-4968-a300-a78d1d318b27.png)
+
