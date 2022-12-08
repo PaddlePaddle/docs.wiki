@@ -22,4 +22,12 @@
 
 Note：使用此方法，需要等 Paddle PR 的 `PR-CI-Build` 流水线通过后，才会正确的构建 Paddle 的预览。
 
-### 四、Paddle 的预览(暂未支持)
+### 四、Paddle 的预览(支持)
+你可以在 Paddle PR 的描述区，提交PR并在commit 阶段，加上 关键词 `test=docs_preview` 同时构建 Paddle PR的预览，即英文文档预览（xxx 为 Paddle 的PR号=）。
+![image](https://user-images.githubusercontent.com/79295425/206376276-4653823f-d476-4ef8-b1b1-75129bff94f6.png)
+
+
+Note：使用此方法，需要等 Paddle PR 的 `PR-CI-Build` 流水线通过后，才会正确的构建 Paddle 的预览。
+并由paddle-bot触发回复：
+
+![image](https://user-images.githubusercontent.com/79295425/206376276-4653823f-d476-4ef8-b1b1-75129bff94f6.png)
