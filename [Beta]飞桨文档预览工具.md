@@ -13,7 +13,7 @@
 
 只需要等 Docs-New 的CI运行完成后（注意，目前要能运行至只差 `approve` 的状态，才能正常预览，否则可能会 Oops），就可以正常预览了。
 
-### 三、Paddle 的预览
+## 三、Paddle 的预览
 
 你可以在 Paddle PR 的描述区，提交PR并在 commit 阶段，加上 关键词 `test=docs_preview` 用于构建 Paddle PR 的预览，即英文文档预览。
 
